@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+ultralytics
+python-multipart
+torch
+opencv-python-headless
+psutil
+azure-identity
+azure-storage-blob
